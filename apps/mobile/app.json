@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Foke",
+    "slug": "foke",
+    "scheme": "foke",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F3E8"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F8F3E8"
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-image-picker",
+      "expo-contacts",
+      "expo-av"
+    ]
+  }
+}
